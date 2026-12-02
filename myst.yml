@@ -14,86 +14,74 @@ project:
     - .venv/**
   toc:
     - file: intro.md
-    - title: "Module 1: Introduction to ML"
+    - file: modules/01_intro_ml/index.md
+      title: "Module 1: Introduction to ML"
       children:
-        - file: modules/01_intro_ml/index.md
-          title: "Overview"
         - file: modules/01_intro_ml/ch01.ipynb
           title: "Chapter Notebook"
-    - title: "Module 2: Linear Classifiers"
+    - file: modules/02_linear_classifiers/index.md
+      title: "Module 2: Linear Classifiers"
       children:
-        - file: modules/02_linear_classifiers/index.md
-          title: "Overview"
         - file: modules/02_linear_classifiers/ch02-BAJ.ipynb
           title: "Chapter Notebook"
-    - title: "Module 3: ML Classifiers with Scikit-Learn"
+    - file: modules/03_sklearn_classifiers/index.md
+      title: "Module 3: ML Classifiers with Scikit-Learn"
       children:
-        - file: modules/03_sklearn_classifiers/index.md
-          title: "Overview"
         - file: modules/03_sklearn_classifiers/ch03-BAJ.ipynb
           title: "Chapter Notebook"
-    - title: "Module 4: Data Preprocessing"
+    - file: modules/04_data_preprocessing/index.md
+      title: "Module 4: Data Preprocessing"
       children:
-        - file: modules/04_data_preprocessing/index.md
-          title: "Overview"
         - file: modules/04_data_preprocessing/ch04-BAJ.ipynb
           title: "Chapter Notebook"
-    - title: "Module 5: Dimensionality Reduction"
+    - file: modules/05_dimensionality_reduction/index.md
+      title: "Module 5: Dimensionality Reduction"
       children:
-        - file: modules/05_dimensionality_reduction/index.md
-          title: "Overview"
         - file: modules/05_dimensionality_reduction/ch05-BAJ.ipynb
           title: "Chapter Notebook"
         - file: modules/05_dimensionality_reduction/AdditionalExample-BAJ-release.ipynb
           title: "Additional Worked Example"
-    - title: "Module 6: Model Evaluation & Tuning"
+    - file: modules/06_model_evaluation/index.md
+      title: "Module 6: Model Evaluation & Tuning"
       children:
-        - file: modules/06_model_evaluation/index.md
-          title: "Overview"
         - file: modules/06_model_evaluation/ch06-BAJ.ipynb
           title: "Chapter Notebook"
-    - title: "Module 7: Ensemble Methods"
+    - file: modules/07_ensemble_methods/index.md
+      title: "Module 7: Ensemble Methods"
       children:
-        - file: modules/07_ensemble_methods/index.md
-          title: "Overview"
         - file: notebooks/01_ensemble_methods.ipynb
           title: "Theory & Fundamentals"
         - file: notebooks/01b_ensemble_fraud_detection.ipynb
           title: "Applied: Fraud Detection"
         - file: modules/07_ensemble_methods/ch07-BAJ.ipynb
           title: "Chapter Notebook"
-    - title: "Module 8: Sentiment Analysis"
+    - file: modules/08_sentiment_analysis/index.md
+      title: "Module 8: Sentiment Analysis"
       children:
-        - file: modules/08_sentiment_analysis/index.md
-          title: "Overview"
         - file: modules/08_sentiment_analysis/ch08-UWFLecture.ipynb
           title: "Chapter Notebook"
-    - title: "Module 9: Regression Analysis"
+    - file: modules/09_regression/index.md
+      title: "Module 9: Regression Analysis"
       children:
-        - file: modules/09_regression/index.md
-          title: "Overview"
         - file: modules/09_regression/ch09_BAJ.ipynb
           title: "Chapter Notebook"
-    - title: "Module 10: Clustering"
+    - file: modules/10_clustering/index.md
+      title: "Module 10: Clustering"
       children:
-        - file: modules/10_clustering/index.md
-          title: "Overview"
         - file: modules/10_clustering/ch10-UWFLecture.ipynb
           title: "Chapter Notebook"
-    - title: "Module 11: Neural Networks"
+    - file: modules/11_neural_networks/index.md
+      title: "Module 11: Neural Networks"
       children:
-        - file: modules/11_neural_networks/index.md
-          title: "Overview"
         - file: notebooks/02_neural_networks.ipynb
           title: "Theory & Fundamentals"
         - file: notebooks/02b_neural_network_digit_recognition.ipynb
           title: "Applied: Digit Recognition"
         - file: modules/11_neural_networks/ch11-UWFLecture.ipynb
           title: "Chapter Notebook"
-    - title: "Module 12: PyTorch"
+    - file: modules/12_pytorch/index.md
+      title: "Module 12: PyTorch"
       children:
-        - file: modules/12_pytorch/index.md
-          title: "Overview"
         - file: modules/12_pytorch/ch12_part1-UWFLecture.ipynb
           title: "PyTorch Fundamentals (Part 1)"
         - file: modules/12_pytorch/ch12_part2-UWFLecture.ipynb
@@ -102,34 +90,29 @@ project:
           title: "Mechanics of PyTorch (Part 1)"
         - file: modules/12_pytorch/ch13_part2-UWFLecture.ipynb
           title: "Mechanics of PyTorch (Part 2)"
-    - title: "Module 13: Convolutional Neural Networks"
+    - file: modules/13_cnn/index.md
+      title: "Module 13: Convolutional Neural Networks"
       children:
-        - file: modules/13_cnn/index.md
-          title: "Overview"
         - file: modules/13_cnn/ch14-UWFLecture.ipynb
           title: "Chapter Notebook"
-    - title: "Module 14: Recurrent Neural Networks"
+    - file: modules/14_rnn/index.md
+      title: "Module 14: Recurrent Neural Networks"
       children:
-        - file: modules/14_rnn/index.md
-          title: "Overview"
         - file: modules/14_rnn/ch15-UWFLectureCode.ipynb
           title: "Chapter Notebook"
-    - title: "Module 15: Transformers"
+    - file: modules/15_transformers/index.md
+      title: "Module 15: Transformers"
       children:
-        - file: modules/15_transformers/index.md
-          title: "Overview"
         - file: modules/15_transformers/ch16-UWFCodeLecture.ipynb
           title: "Chapter Notebook"
-    - title: "Module 16: Reinforcement Learning"
+    - file: modules/16_rl/index.md
+      title: "Module 16: Reinforcement Learning"
       children:
-        - file: modules/16_rl/index.md
-          title: "Overview"
         - file: modules/16_rl/RL-LectureCode.ipynb
           title: "Lecture Notebook"
-    - title: "Module 17: Large Language Models"
+    - file: modules/17_llm/00-toc-llm.md
+      title: "Module 17: Large Language Models"
       children:
-        - file: modules/17_llm/00-toc-llm.md
-          title: "Overview"
         - file: modules/17_llm/01_tokenization.ipynb
           title: "Tokenization"
         - file: modules/17_llm/02_attention.ipynb
