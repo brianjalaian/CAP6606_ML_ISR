@@ -56,6 +56,30 @@ function writeRedirects(dir) {
   return dirs.length
 }
 
+// 3. Cookie consent + Google Analytics (assets/consent-analytics.js). GA4 property
+//    "brianjalaian.com" (shared with the personal and lab sites; filter by hostname).
+//    Loads only after the visitor accepts. Cloudflare Web Analytics runs via the zone.
+const GA_ID = 'G-2M8K8LD50G'
+function addAnalytics(dir) {
+  fs.copyFileSync('assets/consent-analytics.js', path.join(dir, 'consent-analytics.js'))
+  const tag = `<script src="/consent-analytics.js" data-ga="${GA_ID}" defer></script>`
+  let count = 0
+  const walk = (d) => {
+    for (const entry of fs.readdirSync(d, { withFileTypes: true })) {
+      const full = path.join(d, entry.name)
+      if (entry.isDirectory()) { walk(full); continue }
+      if (path.extname(entry.name) !== '.html') continue
+      const html = fs.readFileSync(full, 'utf8')
+      if (html.includes(tag) || !html.includes('</head>')) continue
+      fs.writeFileSync(full, html.replace('</head>', tag + '</head>'))
+      count += 1
+    }
+  }
+  walk(dir)
+  return count
+}
+
 const rewritten = rewriteLocalhost(publishDir)
 const redirects = writeRedirects(publishDir)
-console.log(`postbuild: rewrote localhost URLs in ${rewritten} file(s); wrote ${redirects} redirect(s)`)
+const tagged = addAnalytics(publishDir)
+console.log(`postbuild: rewrote localhost URLs in ${rewritten} file(s); wrote ${redirects} redirect(s); added analytics to ${tagged} page(s)`)

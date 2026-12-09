@@ -43,3 +43,5 @@ By the end of the course you will be able to:
 5. Judge whether a reported result is real by applying sound evaluation practice.
 
 Start with [Module 1: Introduction to Machine Learning](modules/01_intro_ml/index.md).
+
+<small>[Cookie settings](https://courses.brianjalaian.com/#cookie-settings)</small>
