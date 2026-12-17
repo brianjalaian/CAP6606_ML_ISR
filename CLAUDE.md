@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 **CAP6606: Machine Learning for Intelligent Systems & Robotics** — an interactive course built as a Jupyter Book (MyST-based). Each lecture consists of multiple coordinated artifacts created together:
 
-1. **Slide deck** — Reveal.js in `~/Workspace/markdown-slides/<module-name>/`. Edit `slides.local.md` (the source — has `Note:` blocks for recording, gitignored). `slides.md` is auto-generated stripped output committed to GitHub Pages — never edit it directly.
+1. **Slide deck** — Reveal.js in `~/Workspace/teaching/markdown-slides/<module-name>/`. Edit `slides.local.md` (the source — has `Note:` blocks for recording, gitignored). `slides.md` is auto-generated stripped output committed to GitHub Pages — never edit it directly.
 2. **Theory notebook** — `notebooks/<nn>_<topic>.ipynb` (fundamentals, derivations, code walkthroughs)
 3. **Applied notebook** — `notebooks/<nn>b_<topic>.ipynb` (real-world case study)
 4. **Module overview page** — `modules/<nn>_<name>/index.md` (prerequisites, learning objectives, links)
@@ -20,13 +20,13 @@ Always run **both** servers when doing course development — open two terminal 
 
 **Terminal 1 — Course site** → http://localhost:3000
 ```bash
-cd ~/Workspace/CAP6606_ml_for_intelligent_systems
+cd ~/Workspace/teaching/CAP6606_ml_for_intelligent_systems
 npx jupyter-book start
 ```
 
 **Terminal 2 — Slides** → http://localhost:8000/\<deck-name\>/
 ```bash
-cd ~/Workspace/markdown-slides/reveal.js
+cd ~/Workspace/teaching/markdown-slides/reveal.js
 npm start -- --root ../
 ```
 > `--root ../` is required — without it the server can't find the slide decks.
@@ -63,7 +63,7 @@ Runs at `http://localhost:8888`.
 
 ## Related Repo: Slide Decks
 
-Slide decks live in `~/Workspace/markdown-slides/` (GitHub: `https://github.com/brianjalaian/markdown-slides`), deployed to GitHub Pages at `https://brianjalaian.github.io/markdown-slides/`.
+Slide decks live in `~/Workspace/teaching/markdown-slides/` (GitHub: `https://github.com/brianjalaian/markdown-slides`), deployed to GitHub Pages at `https://brianjalaian.github.io/markdown-slides/`.
 
 - Each deck: `<module-name>/index.html` + `<module-name>/slides.local.md` (source, with notes, **gitignored**) + `<module-name>/slides.md` (auto-generated, no notes, committed) + optional `<module-name>/figure/`
 - `index.html` branches on hostname: localhost loads `slides.local.md` (with notes), GitHub Pages loads `slides.md` (no notes). Force-test the public version locally with `?public=1`.
@@ -72,7 +72,7 @@ Slide decks live in `~/Workspace/markdown-slides/` (GitHub: `https://github.com/
 - Math: MathJax inline `$...$` and display `$$...$$`
 - Presenter notes: `Note:` block after slide content, before `---` — opens with `S` key in browser. Notes are **private** — never edit slides.md to add notes; always work in slides.local.md.
 - When linking slides from the course site, always use the GitHub Pages URL (e.g., `https://brianjalaian.github.io/markdown-slides/ensemble-methods/`)
-- To develop slides: `cd ~/Workspace/markdown-slides/reveal.js && npm start -- --root ../` (the `--root ../` is required so all decks are reachable at `localhost:8000/<deck-name>/`)
+- To develop slides: `cd ~/Workspace/teaching/markdown-slides/reveal.js && npm start -- --root ../` (the `--root ../` is required so all decks are reachable at `localhost:8000/<deck-name>/`)
 
 ### Slide Content Rules
 
@@ -127,7 +127,7 @@ Has access to WebSearch, WebFetch, Read (the Raschka PDF in `resource/`), Brave 
 
 ## Adding a New Lecture Module
 
-1. **Slides**: Create `~/Workspace/markdown-slides/<module>/slides.local.md` (source, with `Note:` blocks) + `index.html` (copy from `ensemble-methods/` as template — it has the hostname-branching script and the canonical Reveal config). The first commit will auto-generate `slides.md` via the pre-commit hook.
+1. **Slides**: Create `~/Workspace/teaching/markdown-slides/<module>/slides.local.md` (source, with `Note:` blocks) + `index.html` (copy from `ensemble-methods/` as template — it has the hostname-branching script and the canonical Reveal config). The first commit will auto-generate `slides.md` via the pre-commit hook.
 2. **Theory notebook**: Create `notebooks/<nn>_<topic>.ipynb` with Colab/Kaggle badges in first markdown cell
 3. **Applied notebook**: Create `notebooks/<nn>b_<topic>.ipynb` with real-world case study
 4. **Place data files** alongside notebooks in `notebooks/` (add large files to `.gitignore`)

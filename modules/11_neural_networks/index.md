@@ -25,13 +25,13 @@ Run both development servers in separate terminals:
 
 ```bash
 # Course site and notebooks → http://localhost:3000
-cd ~/Workspace/CAP6606_ml_for_intelligent_systems
+cd ~/Workspace/teaching/CAP6606_ml_for_intelligent_systems
 npx jupyter-book start
 ```
 
 ```bash
 # Slides → http://localhost:8000/neural-networks/
-cd ~/Workspace/markdown-slides/reveal.js
+cd ~/Workspace/teaching/markdown-slides/reveal.js
 npm start -- --root ../
 ```
 
